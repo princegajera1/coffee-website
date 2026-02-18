@@ -639,3 +639,138 @@ header .navbar {
 }
 
 
+/* ===========================
+   MOBILE RESPONSIVE DESIGN
+   =========================== */
+
+.menu-toggle{
+  display:none;
+  font-size:26px;
+  color:white;
+  cursor:pointer;
+}
+
+/* Tablet */
+@media(max-width:1024px){
+
+  .hero-section .section-content{
+    flex-direction:column;
+    text-align:center;
+    padding-top:120px;
+  }
+
+  .hero-section .hero-details .description{
+    max-width:100%;
+  }
+
+  .hero-section .hero-image-wrapper{
+    max-width:350px;
+    margin:40px auto 0;
+  }
+
+  /* MENU SECTION */
+  .menu-section .menu-list .menu-item{
+    width:calc(100% / 2 - 40px);
+  }
+
+  /* GALLERY */
+  .gallery-container{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  /* CONTACT */
+  .contact-container{
+    flex-direction:column;
+  }
+
+}
+
+/* MOBILE PHONE */
+@media(max-width:768px){
+
+  /* NAVBAR */
+  .menu-toggle{
+    display:block;
+  }
+
+  .navbar{
+    position:relative;
+  }
+
+  .nav-menu{
+    position:absolute;
+    top:80px;
+    left:0;
+    width:100%;
+    background:#2a0d03;
+    flex-direction:column;
+    align-items:center;
+    max-height:0;
+    overflow:hidden;
+    transition:0.4s;
+  }
+
+  .nav-menu.active{
+    max-height:400px;
+    padding:20px 0;
+  }
+
+  .nav-item{
+    margin:12px 0;
+  }
+
+  /* HERO */
+  .hero-section{
+    padding:40px 0;
+  }
+
+  .hero-section .hero-details .title{
+    font-size:32px;
+  }
+
+  .hero-section .hero-details .subtitle{
+    font-size:18px;
+  }
+
+  /* ABOUT */
+  .about-section .section-content{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .about-section .about-image-wrapper .about-img{
+    width:260px;
+    height:260px;
+  }
+
+  .about-section .about-details{
+    max-width:100%;
+  }
+
+  /* MENU ITEMS */
+  .menu-section .menu-list{
+    gap:50px;
+  }
+
+  .menu-section .menu-list .menu-item{
+    width:100%;
+  }
+
+  /* TESTIMONIAL */
+  .testimonials-section .testimonial{
+    width:90%;
+  }
+
+  /* GALLERY */
+  .gallery-container{
+    grid-template-columns:1fr;
+  }
+
+  /* FOOTER */
+  .footer-container{
+    flex-direction:column;
+    gap:15px;
+    text-align:center;
+  }
+
+}
